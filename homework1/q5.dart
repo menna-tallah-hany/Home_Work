@@ -14,7 +14,7 @@ be changed later.
  */
 void main() {
   var age = 12;
-  age = "mohammed"; // cannot be cgange.
+ // age = "mohammed"; // cannot be cgange.
   dynamic name = "mutafa";
   name = 40;
 }
